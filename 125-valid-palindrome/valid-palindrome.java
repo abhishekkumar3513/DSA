@@ -1,5 +1,6 @@
 class Solution {
     public boolean isPalindrome(String s) {
+        int n=s.length();
         int left=0;
         int right=s.length()-1;
         while(left<right){
@@ -14,7 +15,7 @@ class Solution {
             }
             left++;
             right--;
-        }
-        return true;
+            }
+        return true; 
     }
 }
